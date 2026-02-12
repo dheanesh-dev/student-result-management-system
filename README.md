@@ -1,4 +1,4 @@
-Student Result Management System (CLI)
+🎓 Student Result Management System (CLI)
 
 A Python-based Command Line Interface (CLI) backend project to manage student results efficiently.
 This application demonstrates core backend concepts like CRUD operations, file handling, validation, and modular design using Python.
